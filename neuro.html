@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlock Your Genius Brainwaves | NeuroEnergizer</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B1120',
+                            primary: '#38BDF8',
+                            accent: '#818CF8',
+                            button: '#10B981',
+                            buttonHover: '#059669'
+                        }
+                    },
+                    animation: {
+                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom glowing effect for the main button */
+        .glow-button {
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
+            transition: all 0.3s ease;
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.8);
+            transform: translateY(-2px);
+        }
+        body {
+            background-color: #0B1120;
+            background-image: radial-gradient(circle at top, #1E1B4B 0%, #0B1120 100%);
+        }
+    </style>
+</head>
+<body class="text-gray-100 min-h-screen flex flex-col items-center justify-center">
+
+    <!-- Top Alert Bar -->
+    <div class="w-full bg-red-600 text-white text-center py-2 text-sm md:text-base font-semibold px-4 tracking-wide">
+        <span class="animate-pulse inline-block mr-2">🔴</span> TRENDING: The "7-Second" Ritual for Laser Focus & Mental Clarity
+    </div>
+
+    <!-- Main Container -->
+    <main class="max-w-4xl w-full px-6 py-8 md:py-12 mx-auto flex-grow flex flex-col items-center">
+        
+        <!-- Pre-Headline -->
+        <p class="text-brand-primary font-semibold text-sm md:text-lg uppercase tracking-widest mb-3 text-center">
+            New Neuroscience Discovery
+        </p>
+
+        <!-- Main Headline -->
+        <h1 class="text-3xl md:text-5xl font-extrabold text-center leading-tight mb-6 text-white">
+            How To Eliminate "Brain Fog" And Activate Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-accent">Genius Brainwaves</span> In Just 7 Seconds A Day
+        </h1>
+
+        <!-- Sub-headline -->
+        <p class="text-lg md:text-xl text-gray-300 text-center mb-10 max-w-2xl mx-auto">
+            Without expensive pills, jittery energy drinks, or spending hours meditating...
+        </p>
+
+        <!-- Content Split Section -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 w-full mb-12 bg-slate-800/50 p-6 md:p-8 rounded-2xl border border-slate-700 shadow-2xl">
+            
+            <!-- Left Side: Image -->
+            <div class="w-full md:w-1/2 relative">
+                <!-- Replace the src below with the image URL from your affiliate link -->
+                <!-- Example: src="https://neuroenergizer.com/images/product-mockup.png" -->
+                <img 
+                    src="https://images.unsplash.com/photo-1559757175-5700dde675bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                    alt="Brain mapping technology" 
+                    class="rounded-xl shadow-lg border-2 border-brand-primary/30 w-full object-cover h-64 md:h-80"
+                >
+                <div class="absolute -bottom-4 -right-4 bg-brand-primary text-brand-dark font-bold py-2 px-4 rounded-full shadow-lg transform rotate-3">
+                    Backed by Science!
+                </div>
+            </div>
+
+            <!-- Right Side: Bullet Points -->
+            <div class="w-full md:w-1/2 flex flex-col justify-center">
+                <h3 class="text-2xl font-bold mb-4 text-white">Discover the hidden audio frequency that helps you:</h3>
+                
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <!-- Check Icon -->
+                        <svg class="w-6 h-6 text-brand-button mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-gray-300"><strong>Flip the switch</strong> on deep, uninterrupted focus and productivity.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-brand-button mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-gray-300"><strong>Wash away stress</strong> and anxiety before it ruins your day.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-brand-button mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-gray-300"><strong>Enhance memory retention</strong> so you can learn new things faster.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-brand-button mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-gray-300"><strong>Connect your brain's hemispheres</strong> for elite-level problem solving.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Call to Action Section -->
+        <div class="w-full text-center max-w-3xl mx-auto">
+            <p class="text-gray-400 mb-6 italic text-sm md:text-base">
+                * Over 14,000 men and women are already using this simple daily ritual. Watch the free presentation before the pharmaceutical industry forces it offline.
+            </p>
+            
+            <!-- REPLACE '#' WITH YOUR AFFILIATE LINK -->
+            <a href="YOUR_AFFILIATE_LINK_HERE" class="inline-flex items-center justify-center w-full md:w-auto px-8 py-5 text-xl md:text-2xl font-bold text-white bg-brand-button rounded-full glow-button uppercase tracking-wide">
+                Watch The Free Video Now
+                <svg class="w-6 h-6 ml-3 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+            
+            <div class="mt-6 flex items-center justify-center space-x-2 text-sm text-gray-400">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                <span>Your information is 100% secure.</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer / Disclaimers -->
+    <footer class="w-full bg-slate-900 border-t border-slate-800 py-8 px-4 text-center text-xs text-gray-500 mt-auto">
+        <div class="max-w-5xl mx-auto">
+            <p class="mb-4">
+                <strong>Affiliate Disclosure:</strong> The links on this page may be affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you.
+            </p>
+            <p class="mb-4">
+                <strong>Disclaimer:</strong> The content provided on this website is for informational purposes only and is not intended as medical advice. Always consult with a qualified healthcare provider regarding any health concerns or before starting any new program.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 mt-6">
+                <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Contact Us</a>
+            </div>
+            <p class="mt-6">&copy; <span id="year"></span> All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer automatically
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
